@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/tv_background"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingStart="64dp"
+        android:paddingEnd="64dp"
+        android:paddingTop="36dp"
+        android:paddingBottom="36dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WMC CAST"
+            android:textColor="#62D5C8"
+            android:textSize="16sp"
+            android:letterSpacing="0.22"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="无线投屏中心"
+            android:textColor="#F3F6FC"
+            android:textSize="38sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="接收服务尚未启动"
+            android:textColor="#AAB8CC"
+            android:textSize="20sp" />
+        <TextView
+            android:id="@+id/deviceInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="等待局域网接收模块初始化"
+            android:textColor="#71839D"
+            android:textSize="16sp" />
+        <Button
+            android:id="@+id/startButton"
+            android:layout_width="240dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="34dp"
+            android:text="启动接收服务"
+            android:textSize="18sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="第一阶段：接收端基础框架"
+            android:textColor="#62D5C8"
+            android:textSize="15sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:maxWidth="720dp"
+            android:text="媒体投屏、屏幕镜像与发送端将在后续阶段逐项接入并进行真机验证。"
+            android:textColor="#AAB8CC"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>
